@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp">
+
+    <!-- Tiêu đề -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cupcake"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Hình cupcake -->
+    <ImageView
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@drawable/cupcake"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Text -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Order Cupcakes"
+        android:textSize="18sp"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Button -->
+    <Button
+        android:id="@+id/btnOne"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="One Cupcake"/>
+
+    <Button
+        android:id="@+id/btnSix"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Six Cupcakes"
+        android:layout_marginTop="8dp"/>
+
+    <Button
+        android:id="@+id/btnTwelve"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Twelve Cupcakes"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>
